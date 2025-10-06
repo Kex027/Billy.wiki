@@ -1,4 +1,4 @@
-# Welcome to the Billy wiki!
+# Billy design document
 
 ### Goals:
 * Dividing bills among individual people in a specific way.  
