@@ -17,5 +17,5 @@
 ### Users:
 Each user has an identical account with the same capabilities.  
 The distinction appears only within a group, where the user can be:  
-* Group owner – can add and remove members and manage all expenses within the group  
+* Group owner – can add and remove members and manage all expenses within the group. Group owner can also create expenses covered by virtual user
 * Group member – manages their own expenses  
