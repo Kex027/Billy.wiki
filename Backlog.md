@@ -6,8 +6,8 @@
 
 3. Database - PostgreSQL
 
-4. Hosting
+4. Hosting - Render free pricing plan
 
-5. Respository and documentation
+5. Respository and documentation - GitHub & GitHub Wiki
 
 6. Docker and CI/CD to consider in the future
