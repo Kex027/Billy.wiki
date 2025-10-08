@@ -1,4 +1,4 @@
-### Key areas and used technologies:
+### Key development areas and used technologies:
 
 1. Frontend
 
